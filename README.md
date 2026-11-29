@@ -39,6 +39,8 @@ npm run build
 npm run preview
 ```
 
+`npm test` runs the node:test suite in `tests/`, covering the seed data helpers and the in-browser database service's defaults, fallbacks and validation.
+
 ## Verification
 
 Production build succeeds. Local browser checks cover the eight-piece initial catalogue, English search and empty state, disabled sold-out action, basket persistence, seller create/edit/reload, admin rendering, mobile horizontal fit and browser script errors. Product and artisan validation dialogs and order views were also visually inspected. These checks do not verify production security or a real ordering backend.
