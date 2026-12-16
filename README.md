@@ -39,7 +39,7 @@ npm run build
 npm run preview
 ```
 
-`npm test` runs the node:test suite in `tests/`, covering the seed data helpers, the in-browser database service's defaults, fallbacks and validation, and the basket and demo-order stores' stock limits, seller fallbacks and clearing.
+`npm test` runs the node:test suite in `tests/`, covering the seed data helpers, the in-browser database service, the browser stores (basket, demo orders, theme and auth) and the record validation helpers.
 
 ## Verification
 
